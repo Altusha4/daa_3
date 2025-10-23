@@ -1,0 +1,40 @@
+plugins {
+    id 'java'
+    id 'application'
+}
+
+group = 'daa_assignment3'
+version = '1.0.0'
+
+repositories {
+    // Здесь Gradle ищет библиотеки
+    mavenCentral()
+}
+
+dependencies {
+    // Библиотека для работы с JSON
+    implementation 'com.google.code.gson:gson:2.11.0'
+
+    // (Необязательно, но полезно) — для тестов JUnit 5
+    testImplementation 'org.junit.jupiter:junit-jupiter:5.11.0'
+}
+
+application {
+    // Класс, где находится метод main()
+    mainClass = 'runner.KruskalRunner'
+}
+
+java {
+    toolchain {
+        // Укажи версию JDK, установленную в IntelliJ (например, 17)
+        languageVersion = JavaLanguageVersion.of(17)
+    }
+}
+
+tasks.withType(JavaCompile).configureEach {
+    options.encoding = 'UTF-8'
+}
+
+tasks.test {
+    useJUnitPlatform()
+}
