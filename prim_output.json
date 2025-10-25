@@ -1,0 +1,132 @@
+{
+  "results" : [ {
+    "graph_id" : 1,
+    "input_stats" : {
+      "vertices" : 5,
+      "edges" : 7
+    },
+    "prim" : {
+      "mst_edges" : [ {
+        "from" : "A",
+        "to" : "C",
+        "weight" : 3
+      }, {
+        "from" : "B",
+        "to" : "C",
+        "weight" : 2
+      }, {
+        "from" : "B",
+        "to" : "D",
+        "weight" : 5
+      }, {
+        "from" : "D",
+        "to" : "E",
+        "weight" : 6
+      } ],
+      "total_cost" : 16.0,
+      "operations_count" : 39,
+      "execution_time_ms" : 1.403667
+    },
+    "kruskal" : null
+  }, {
+    "graph_id" : 2,
+    "input_stats" : {
+      "vertices" : 4,
+      "edges" : 5
+    },
+    "prim" : {
+      "mst_edges" : [ {
+        "from" : "A",
+        "to" : "B",
+        "weight" : 1
+      }, {
+        "from" : "B",
+        "to" : "C",
+        "weight" : 2
+      }, {
+        "from" : "C",
+        "to" : "D",
+        "weight" : 3
+      } ],
+      "total_cost" : 6.0,
+      "operations_count" : 28,
+      "execution_time_ms" : 0.029
+    },
+    "kruskal" : null
+  }, {
+    "graph_id" : 3,
+    "input_stats" : {
+      "vertices" : 5,
+      "edges" : 3
+    },
+    "prim" : {
+      "mst_edges" : [ {
+        "from" : "A",
+        "to" : "B",
+        "weight" : 1
+      }, {
+        "from" : "B",
+        "to" : "C",
+        "weight" : 2
+      }, {
+        "from" : "C",
+        "to" : "D",
+        "weight" : 3
+      } ],
+      "total_cost" : 6.0,
+      "operations_count" : 22,
+      "execution_time_ms" : 0.013334
+    },
+    "kruskal" : null
+  }, {
+    "graph_id" : 4,
+    "input_stats" : {
+      "vertices" : 5,
+      "edges" : 6
+    },
+    "prim" : {
+      "mst_edges" : [ {
+        "from" : "A",
+        "to" : "B",
+        "weight" : 1
+      }, {
+        "from" : "B",
+        "to" : "C",
+        "weight" : 2
+      }, {
+        "from" : "C",
+        "to" : "D",
+        "weight" : 3
+      }, {
+        "from" : "D",
+        "to" : "E",
+        "weight" : 4
+      } ],
+      "total_cost" : 10.0,
+      "operations_count" : 35,
+      "execution_time_ms" : 0.020417
+    },
+    "kruskal" : null
+  }, {
+    "graph_id" : 5,
+    "input_stats" : {
+      "vertices" : 5,
+      "edges" : 2
+    },
+    "prim" : {
+      "mst_edges" : [ {
+        "from" : "A",
+        "to" : "B",
+        "weight" : 1
+      }, {
+        "from" : "B",
+        "to" : "C",
+        "weight" : 2
+      } ],
+      "total_cost" : 3.0,
+      "operations_count" : 15,
+      "execution_time_ms" : 0.011042
+    },
+    "kruskal" : null
+  } ]
+}
